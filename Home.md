@@ -1,3 +1,3 @@
 https://github.com/nnpa/jsock/blob/master/doc/jsock.doc
 
-http://jsockframework.blogspot.ru/2016/10/jsock-framework-doc-1.html?view=sidebar
+https://jsocket-java.blogspot.ru/2017/02/jsocket-framework-documentation.html?view=sidebar
